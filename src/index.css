@@ -1,0 +1,9 @@
+﻿body { margin: 0; background: #f5f7fb; color: #182742; font-family: system-ui, sans-serif; }
+main { max-width: 34rem; margin: 10vh auto; padding: 2rem; }
+p { color: #516079; }
+form { display: flex; gap: .5rem; }
+input, button { font: inherit; padding: .8rem 1rem; border-radius: .6rem; }
+input { flex: 1; min-width: 0; border: 1px solid #bcc7da; }
+button { background: #284ace; color: white; border: none; cursor: pointer; }
+li { padding: .8rem; overflow-wrap: anywhere; }
+[role=alert] { color: #b32525; }
